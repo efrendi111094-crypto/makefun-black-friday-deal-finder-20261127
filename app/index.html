@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday Deal Finder</title>
+<meta name="description" content="47 real Black Friday and Cyber Monday deals, checked at their stores on 27 Nov 2026. Search and filter by category, store, discount and verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY · 27 NOV 2026 — CYBER MONDAY · 30 NOV 2026</p>
+    <h1><span class="beacon">◉</span> Bargain Beacon</h1>
+    <p class="tagline">Real deals, checked at the store today — not list prices dressed up as bargains.</p>
+    <p class="stats">
+      <span><strong id="deal-total">47</strong> deals</span>
+      <span><strong id="store-total">10</strong> stores</span>
+      <span><strong id="newlow-total">13</strong> new lows</span>
+      <span><strong id="saving-total">$10,021</strong> total saving</span>
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Find a deal">
+    <label>Search <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Dyson”…"></label>
+    <label>Category <select id="category"></select></label>
+    <label>Store <select id="store"></select></label>
+    <label>Min. discount
+      <select id="discount">
+        <option value="">Any discount</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+        <option value="60">60% off or more</option>
+        <option value="70">70% off or more</option>
+      </select>
+    </label>
+    <label>Verdict <select id="verdict"></select></label>
+    <label>Sort by
+      <select id="sort">
+        <option value="off">Biggest discount</option>
+        <option value="saved">Biggest saving ($)</option>
+        <option value="price">Lowest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+  </section>
+  <p class="quick">Quick views:
+    <a href="#/off/50">50% off or more</a> ·
+    <a href="#/q/AirPods">AirPods</a> ·
+    <a href="#/q/TV">TVs</a> ·
+    <a href="#/q/Dyson">Dyson</a> ·
+    <a href="#/">All deals</a>
+  </p>
+  <p id="count-line" class="count" aria-live="polite"></p>
+  <div id="board"></div>
+
+  <section id="price-check" class="price-check" aria-label="Same product, three stores"></section>
+
+  <section class="method" aria-label="How the deals were checked">
+    <h2>How every price was checked</h2>
+    <p>Each deal on this page was read from a named store or a named deals roundup
+    on Black Friday itself, Friday 27 November 2026, at 10:50 UTC (17:50 WIB).
+    The discount is worked out from the two prices — (usual − sale) ÷ usual —
+    and the verdict says whether the price is really a bargain:</p>
+    <ul>
+      <li><span class="chip">New low</span> — the lowest price the sources report for this product.</li>
+      <li><span class="chip">Strong price</span> — a deep cut on a current, well-reviewed product.</li>
+      <li><span class="chip">Routine sale</span> — a real cut, but a small one, or a bundle priced at the console's own price.</li>
+    </ul>
+    <p>Prices move all day on Black Friday. Every card links to the product at its
+    store — check the price at checkout before you buy. Streaming deals show a
+    monthly price; the card says so.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Bargain Beacon — an independent deal finder built for Black Friday 2026.
+  Prices checked 27 Nov 2026, 10:50 UTC. Store names belong to their owners;
+  links go to the stores, not through any tracker.</p>
+</footer>
+</body>
+</html>
